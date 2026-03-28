@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XXX",
+    "X X"
+  ],
+  "key": {
+    "X": {
+      "item": "cocytus:corrupted_scale"
+    }
+  },
+  "result": {
+    "id": "cocytus:corrupted_helmet",
+    "count": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  #",
+    " #X",
+    "/ X"
+  ],
+  "key": {
+    "#": {
+      "item": "cocytus:corrupted_scale"
+    },
+    "X": {
+      "item": "minecraft:string"
+    },
+    "/": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "cocytus:corrupted_fishing_rod",
+    "count": 1
+  }
+}

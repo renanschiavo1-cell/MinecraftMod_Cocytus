@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "waterlogged=false": { "model": "cocytus:block/corrupted_coral" },
+    "waterlogged=true": { "model": "cocytus:block/corrupted_coral" }
+  }
+}
