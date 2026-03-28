@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/handheld_rod",
+  "textures": {
+    "layer0": "cocytus:item/corrupted_fishing_rod"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "cocytus:cast": 1
+      },
+      "model": "cocytus:item/corrupted_fishing_rod_cast"
+    }
+  ]
+}
